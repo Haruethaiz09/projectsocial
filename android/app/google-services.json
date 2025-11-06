@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830919290441",
+    "project_id": "projectsocial-91c51",
+    "storage_bucket": "projectsocial-91c51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830919290441:android:29b2573f84e6419817d998",
+        "android_client_info": {
+          "package_name": "com.example.projectsocial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHvvU5SBGWblFcSerrkSORkHCaYkJLuNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
