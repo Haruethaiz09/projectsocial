@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 ThemeData lightMode = ThemeData(
   brightness: Brightness.light,
 
-  scaffoldBackgroundColor: const Color.fromARGB(255, 209, 209, 209),
+  scaffoldBackgroundColor: const Color.fromARGB(255, 255, 255, 255),
 
   colorScheme: ColorScheme.light(
     surface: Colors.white,
